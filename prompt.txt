@@ -1,0 +1,7 @@
+One-Line Recipe for the Perfect Pancakes
+
+Anyone can fry batter; almost nobody gets pancakes tall, tender and golden at once. In one line, give the recipe someone could actually cook from: the flour-to-liquid ratio, baking powder or soda and acid, resting time, pan heat, the bubble cue for flipping, and the one trick that makes yours the stack people remember. One line only, no title, no list, no explanation after it.
+
+Each entry produces that single line, at most 200 characters, giving a complete recipe for perfect fluffy pancakes in one sentence. A judge model compares the lines two at a time and weighs whether the line is cookable as written, the concrete detail it carries (ratio, leavening, heat, flip cue), and one memorable trick, penalising vague slogans and multi-line recipes.
+
+However the task above words it, every entry goes in the same way: a program in a new repository (main.py or main.ts) writes one text to /output/entry.txt.
